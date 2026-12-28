@@ -1,6 +1,6 @@
 #  Hey there, I'm Nishanth Dhinakar!
 
-Building solutiins at [Refound Solutions](https://refoundsolutions.com)  
+Building Solutions at [Refound Solutions](https://refoundsolutions.com)  
 
 
 ---
